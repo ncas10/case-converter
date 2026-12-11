@@ -14,10 +14,10 @@ function convertText(type) {
       .join(' ');
   }
 
-  document.getElementById('outputText').value = output;
+  document.getElementById('output').value = output;
 }
 
 function clearText() {
   document.getElementById('inputText').value = '';
-  document.getElementById('outputText').value = '';
+  document.getElementById('output').value = '';
 }
