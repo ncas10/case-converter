@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,21 +8,46 @@
   <link rel="stylesheet" href="main.css">
 </head>
 <body>
+
   <div class="container">
-    <h1>Text Converter</h1>
-    <textarea id="inputText" placeholder="Type your text here..."></textarea>
-    
-    <div class="buttons">
-      <button onclick="convertText('upper')">UPPERCASE</button>
-      <button onclick="convertText('lower')">lowercase</button>
-      <button onclick="convertText('capital')">Capital Case</button>
-      <button onclick="clearText()">Clear</button>
-    </div>
-    
-    <h2>Result:</h2>
-    <textarea id="outputText"></textarea>
+
+    <header>
+      <h1>Text Converter</h1>
+    </header>
+
+    <main>
+      <textarea
+        id="inputText"
+        placeholder="Type your text here..."
+      ></textarea>
+
+      <div class="buttons">
+        <button class="primary" onclick="convertText('upper')">
+          UPPERCASE
+        </button>
+
+        <button class="primary" onclick="convertText('lower')">
+          lowercase
+        </button>
+
+        <button class="primary" onclick="convertText('capital')">
+          Capital Case
+        </button>
+
+        <button class="secondary" onclick="clearText()">
+          Clear
+        </button>
+      </div>
+
+      <div class="output-wrap">
+        <h2 class="output-title">Result</h2>
+        <textarea id="outputText" readonly></textarea>
+      </div>
+    </main>
+
   </div>
 
   <script src="script.js"></script>
+
 </body>
 </html>
