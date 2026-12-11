@@ -23,7 +23,6 @@
 
 * {
   box-sizing: border-box;
-  padding-bottom: 15px;
 }
 
 body {
@@ -85,6 +84,10 @@ textarea:focus {
 
 textarea::placeholder {
   color: var(--muted);
+}
+
+.actions {
+  padding-bottom: 15px;
 }
 
 .buttons {
