@@ -1,4 +1,3 @@
-
 :root {
   color-scheme: dark;
 
@@ -19,6 +18,9 @@
   --output-bg: #101a13;
   --output-border: #245c35;
   --output-title: #86efac;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --bg-input: #101216;
 }
 
 * {
@@ -27,14 +29,23 @@
 
 body {
   margin: 0;
-  font-family: Segoe UI, Arial, sans-serif;
+  font-family: Arial, sans-serif;
   background: var(--bg);
   color: var(--text);
   min-height: 100vh;
   padding: 24px;
-  align-items: center;
   display: flex;
   flex-direction: column;
+}
+
+main {
+    background: #141619;
+    border: 1px #374151;
+    border-radius: 10px;
+    padding: 30px;
+    text-decoration: none;
+    color: #f9fafb;
+    padding: 15px 30px 30px
 }
 
 .container {
@@ -46,50 +57,46 @@ body {
 }
 
 header {
+  align-items: left;
   background: #141414;
   color: white;
   padding-top: 28px;
-  padding-left: 28px;
+  padding-left: 0px;
+  padding-bottom: 20px
 }
 
-h1 {
-  margin: 0;
-  font-size: clamp(1.5rem, 4vw, 2rem);
-  text-align: left;
-}
-
-main {
-  padding: 15px 30px 30px
+p {
+    color: #9ca3af;
+    margin-bottom: 10px;
 }
 
 textarea {
-  display: block;
   width: 100%;
-  min-height: 115px;
-  resize: vertical;
-  border: 1px solid var(--border);
+  min-height: 170px;
+  box-sizing: border-box;
+  padding: 1rem 1.1rem;
+  background-color: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
   border-radius: 12px;
-  padding: 14px;
   font-family: inherit;
   font-size: 1rem;
-  line-height: 1.5;
-  background: var(--input-bg);
-  color: var(--text);
-  outline: none;
-  margin-bottom: 15px;
-}
-
-textarea:focus {
-  border-color: var(--blue);
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, .15);
+  resize: vertical;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 textarea::placeholder {
-  color: var(--muted);
+  color: var(--text-muted);
 }
 
+textarea:focus {
+  outline: none;
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
 .actions {
-  padding-bottom: 15px;
+  padding-top: 8px;
+  padding-bottom: 12px;
 }
 
 .buttons {
@@ -175,3 +182,4 @@ button:active {
     flex-basis: 100%;
   }
 }
+
